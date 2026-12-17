@@ -1,0 +1,6 @@
+# Ignora pastas
+bin
+.project-config/
+
+# Ignora arquivos
+builder.sh
