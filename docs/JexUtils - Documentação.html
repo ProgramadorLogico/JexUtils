@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 24.2.7.2 (Linux)"/>
+	<meta name="created" content="2026-12-17T15:25:25.063809063"/>
+	<meta name="changed" content="2026-12-18T10:44:12.584486026"/>
+	<style type="text/css">
+		@page { size: 21cm 29.7cm; margin: 2cm }
+		p { line-height: 115%; margin-bottom: 0.25cm; background: transparent }
+		a:link { color: #000080; text-decoration: underline }
+	</style>
+</head>
+<body lang="pt-BR" link="#000080" vlink="#800000" dir="ltr"><p style="line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="6" style="font-size: 30pt"><b>JexUtils
+– Documentação</b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="5" style="font-size: 20pt"><b>O
+que é JexUtils</b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="5" style="font-size: 20pt"><b><font size="2" style="font-size: 11pt">	</font></b><font size="2" style="font-size: 11pt"><span style="font-weight: normal">JexUtils
+é basicamente um sistema de classes que formam um auxiliar para seu
+programa Java, você pode importar todos os que você quiser com
+</span></font><b><font size="2" style="font-size: 11pt">import</font></b><font size="2" style="font-size: 11pt"><span style="font-weight: normal">
+e então usá-los livremente.</span></font></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">	A
+versão 1.5, a atual, possui as seguintes ferramentas:</font></font></p>
+<ol>
+	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+	<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">JexProperties;</font></font></p></li>
+	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+	<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">JexLog;</font></font></p></li>
+	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+	<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">JexWait;</font></font></p></li>
+	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+	<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">JexInput;</font></font></p></li>
+	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+	<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">JexUtils;</font></font></p></li>
+	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+	<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">JexTime;</font></font></p></li>
+	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+	<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">JexFile;</font></font></p></li>
+	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+	<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">JexWindow;</font></font></p></li>
+</ol>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">	Por
+ser uma versão inicial esses são ainda recursos simples e
+limitados, mas já ajudam a criar aplicações simples em Java, e
+eles são totalmente de open source, cada, classe, cada arquivo, tudo
+é open source, ou seja, você pode alterar e melhorar o JexUtils e
+publicá-lo para as pessoas, além de você poder pessoalmente
+alterar as classes para seu uso pessoal. </font></font>
+</p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">	Abaixo
+estão os links para o perfil do criador do projeto e o do projeto:</font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-weight: normal">	</span></font></font><a href="https://github.com/ProgramadorLogico"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-weight: normal">Conta
+do criador</span></font></font></a></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">	</font></font><a href="https://github.com/ProgramadorLogico/JexUtils"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">Site
+do JexUtils</font></font></a></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="5" style="font-size: 20pt"><b>Forma
+de instalação (fase inicial)</b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><b>	</b><span style="font-weight: normal">Para
+instalar o  JexUtils, você precisa apenas baixar o arquivo .zip
+disponibilizado na aba releases do GitHub, não existe um método de
+simplesmente instalar, pois ele é uma pacote de utilitários, ele
+pode ou não ser usado em seu projeto, você decide, talvez um dia
+exista um arquivo que instala e depois aplica em projetos que você
+quiser, mas por enquanto não há um meio oficial de instalá-lo na
+sua máquina.</span></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="5" style="font-size: 20pt"><b>Compatibilidade</b></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">	O
+JexUtils está sendo escrito com o OpenJDK-21 para compilar e rodar o
+JexUtils, então é recomendado utilizar versões próximas ou as
+mesmas para garantir compatibilidade com o utilitário.</font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="5" style="font-size: 20pt"><b>Funções
+de cada ferramenta</b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b>JexLog</b></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt">	<font face="Ubuntu Mono"><b>imprimir</b></font><font face="Ubuntu Mono"><b>()</b></font><b>:
+</b>Essa é a clássica, é equivalente a <font face="Ubuntu Mono"><span style="font-style: normal">System.out.println(“Seu
+texto”); </span></font><span style="font-style: normal">Ele
+basicamente funciona assim: Quando você digita imprimir, você pode
+passar qualquer valor, desde que seja de um valor como </span><font face="Ubuntu Mono"><span style="font-style: normal">Integer,
+</span></font><font face="Ubuntu Mono"><span style="font-style: normal">Character,
+Boolean, String, Long, Byte, Short, Double </span></font><span style="font-style: normal">ou
+</span><font face="Ubuntu Mono"><span style="font-style: normal">Float</span></font><span style="font-style: normal">.
+</span><span style="font-style: normal">Caso você queira imprimir um
+objeto, como </span><font face="Ubuntu Mono"><span style="font-style: normal">Objeto
+meuObjeto = new Objeto();</span></font><span style="font-style: normal">
+você deverá converter, pois o </span><font face="Ubuntu Mono"><span style="font-style: normal">imprimir()
+</span></font><span style="font-style: normal">só aceita os citados
+anteriormente.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>i</b></span></font><font face="Ubuntu Mono"><span style="font-style: normal"><b>mprimirML</b></span></font><font face="Ubuntu Mono"><span style="font-style: normal"><b>()</b></span></font><span style="font-style: normal"><b>:
+</b></span><span style="font-style: normal">Este é praticamente
+idêntico ao </span><font face="Ubuntu Mono"><span style="font-style: normal">imprimir()
+</span></font><span style="font-style: normal">porém ele imprime na
+mesma linha, só desce se colocar o comando de quebra de linha no
+final ou na frente, mas diferente do anterior que imprimia </span><span style="font-style: normal">na
+mesma linha e descia, esse já não desce.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>erro</b></span></font><font face="Ubuntu Mono"><span style="font-style: normal"><b>()</b></span></font><span style="font-style: normal"><b>:
+</b></span><span style="font-style: normal">Este agora já imprime em
+vermelho a mensagem que você quiser, um texto vermelho e imprimido
+com está função, com a cor vermelha indicando erro, deixando claro
+que algo está errado.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>erroML</b></span></font><font face="Ubuntu Mono"><span style="font-style: normal"><b>()</b></span></font><span style="font-style: normal"><b>:
+</b></span><span style="font-style: normal">Agora o comando </span><font face="Ubuntu Mono"><span style="font-style: normal">erroML</span></font><font face="Ubuntu Mono"><span style="font-style: normal">()</span></font><span style="font-style: normal">
+imprime a mensagem de erro igual ao </span><font face="Ubuntu Mono"><span style="font-style: normal">erro()</span></font><span style="font-style: normal">
+padrão, porém ele </span><span style="font-style: normal">imprime
+na mesma linha.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>ImprimirT</b></span></font><font face="Ubuntu Mono"><span style="font-style: normal"><b>()</b></span></font><span style="font-style: normal">:
+A função </span><font face="Ubuntu Mono"><span style="font-style: normal">imprimirT</span></font><font face="Ubuntu Mono"><span style="font-style: normal">()</span></font><span style="font-style: normal">
+recebe dois parâmetros, o texto, e o estilo do título, entre 1 e 2,
+então, conforme escolhido ele imprime o título, mas, caso nenhum
+seja escolhido, ele não irá mostrar o título.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>sucesso()</b></span></font><span style="font-style: normal">:
+Este imprime em verde a mensagem que você quiser, indicando que deu
+certo.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>sucessoML()</b></span></font><span style="font-style: normal">:
+Agora este faz o mesmo que </span><font face="Ubuntu Mono"><span style="font-style: normal">sucesso()</span></font><span style="font-style: normal">,
+mas na mesma linha.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>aviso()</b></span></font><span style="font-style: normal">:
+Mostra na tela em amarelo o texto que você escolheu, útil para
+indicar um ponto de atenção.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>avisoML()</b></span></font><span style="font-style: normal">:
+Também mostra na tela em amarelo o texto de aviso mas na mesma
+linha.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>destaque()</b></span></font><span style="font-style: normal">:
+Marca o texto passando negrito, deixando o destacado.	</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>destaqueML()</b></span></font><span style="font-style: normal">:
+Marca o texto passando com negrito só que na mesma linha.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>personalizado()</b></span></font><span style="font-style: normal">:
+Este é o mais livre, permite que você coloque fundo colorido, texto
+colorido, sublinhado, negrito, e outras coisas incríveis, apenas
+passando uma </span><font face="Ubuntu Mono"><span style="font-style: normal">List&lt;String&gt;</span></font><span style="font-style: normal">
+para ele e o seu texto.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>personalizadoML()</b></span></font><span style="font-style: normal">:
+Igual o </span><font face="Ubuntu Mono"><span style="font-style: normal">personalizado()</span></font><span style="font-style: normal">,
+ele mostra o texto personalizado na mesma linha.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>mudarCor()</b></span></font><span style="font-style: normal">:
+Permite mudar a cor de tudo até que seja </span><span style="font-style: normal">redefinido</span><span style="font-style: normal">
+com </span><font face="Ubuntu Mono"><span style="font-style: normal">resetarCor()</span></font><span style="font-style: normal">,
+bom para destacar grandes blocos de textos ou documentações
+pequenas.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>resetarCor()</b></span></font><span style="font-style: normal">:
+</span><span style="font-style: normal">Redefine</span><span style="font-style: normal">
+a cor e todos os estilos aplicados e acumulados ao longo do programa.</span></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">J</span><span style="font-style: normal">exWait</span></b></font></font></p>
+<p style="font-weight: normal; line-height: 100%; margin-bottom: 0cm">
+<font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal"><b>congelar():
+</b></span></font><span style="font-style: normal">Está é a única
+função do </span><font face="Ubuntu Mono"><span style="font-style: normal">JexWait</span></font><span style="font-style: normal">,
+ele apenas espera um certo tempo em milissegundos, o programa congela
+junto.</span></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="font-style: normal; line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b>JexTime</b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">	</span><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">definirFormatoData():
+</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Define
+o formato da data.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">d</span></font></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">efinir</span></font></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">FormatoHora():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Define o formato da hora.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">definirFormatoDataHora():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Define o formato da data e hora.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">getHorarioAtual():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Devolve o horário atual.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">g</span></font></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">etDataAtual():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Devolve a data atual.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">getDataHoraAtual():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Devolve a hora e a data atual.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">g</span></font></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">etAno():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Devolve o ano atual.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">g</span></font></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">etMes():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Devolve o mês atual.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">g</span></font></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">etDia():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Devolve o dia atual.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">g</span></font></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">etDiaDaSemana():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Devolve o dia da semana atual.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">	</span></span></font><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">g</span></font></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">etDataHoraDeLocal():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Devolve data e hora do local passado.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">J</span><span style="font-style: normal">exProperties</span></b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><b><span style="font-style: normal">	</span><font face="Ubuntu Mono"><span style="font-style: normal">definirPropriedade():</span></font></b><span style="font-style: normal"><span style="font-weight: normal">
+Este define o valor de uma propriedade.</span></span></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><b><font face="Ubuntu Mono"><span style="font-style: normal">	obterPropriedade():</span></font></b><span style="font-style: normal"><span style="font-weight: normal">
+Este devolve o valor de uma propriedade.</span></span></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><b><font face="Ubuntu Mono"><span style="font-style: normal">	carregarPropriedades():</span></font></b><span style="font-style: normal"><span style="font-weight: normal">
+Este carrega as propriedades.</span></span></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="2" style="font-size: 11pt"><b><font face="Ubuntu Mono"><span style="font-style: normal">	salvarPropriedades():</span></font><span style="font-style: normal">
+</span></b><span style="font-style: normal"><span style="font-weight: normal">Este
+salva as propriedade</span></span><span style="font-style: normal"><span style="font-weight: normal">s.</span></span></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">J</span><span style="font-style: normal">exInput</span></b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">	</span><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">lerEntrada():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Lê a entrada, apenas lê, não imprime nada.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	lerEntradaM():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Imprime o que for pedido e então lê a entrada.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">Je</span><span style="font-style: normal">xFile</span></b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">	</span><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">existe():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Este método verifica se o arquivo passado nos parâmetros existe.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	criarArquivo():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+O método </span></span></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">criarArquivo()</span></span></font></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+cria um novo arquivo para você, devolvendo um valor booleano para
+indicar se o arquivo foi salvo ou não.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	criarPastaPai():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Este cria a pasta pai do arquivo, ou seja, todos os diretórios até
+o arquivo.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	eArquivo():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Verifica se o File passado é um arquivo.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	eDiretorio():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Verifica
+se o File passado é um diretório.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	escreverLinha():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Escreve
+uma única linha no arquivo passado.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	lerArquivo():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Lê
+um arquivo e devolve uma </span></span></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">List&lt;String&gt;</span></span></font></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+com todas as linhas.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	escreverArquivo():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Escreve
+uma </span></span></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">List&lt;String&gt;</span></span></font></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+inteira dentro de um arquivo passado.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	copiarArquivo():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Copia
+um arquivo de um ponto a outro.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	prepararArquivo():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Faz
+muita das funções acima para poder preparar o arquivo para ser
+escrito.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	getErro():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Obtém
+o último erro que ocorreu enquanto mexia com arquivos.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">J</span><span style="font-style: normal">exWindow</span></b></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><span style="font-style: normal">	</span><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">criarJanela():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Retorna um </span></span></font><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">JFrame</span></span></font></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+com os parâmetros passados.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	criarPainel():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Cria um novo painel e o entrega a você.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	posicionarComponente():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+Permite posicionar os componentes em qualquer posição da janela.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	adicionarElemento():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Adiciona
+um elemento ao painel desejado.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><font face="Ubuntu Sans, sans-serif"><font size="4" style="font-size: 15pt"><b><font face="Ubuntu Mono"><font size="2" style="font-size: 11pt"><span style="font-style: normal">	adicionarEvento():</span></font></font></b><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">
+</span></span></font><font size="2" style="font-size: 11pt"><span style="font-style: normal"><span style="font-weight: normal">Adiciona
+um evento a um botão.</span></span></font></font></font></p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 100%; margin-bottom: 0cm"><br/>
+
+</p>
+</body>
+</html>

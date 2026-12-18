@@ -1,4 +1,4 @@
-package jex.utils.wait;
+package jex.utils;
 
 public final class JexWait {
 	public static void congelar(int milisegundos) {

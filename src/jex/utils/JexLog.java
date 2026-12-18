@@ -1,4 +1,4 @@
-package jex.utils.log;
+package jex.utils;
 
 import java.util.List;
 import java.util.ArrayList;

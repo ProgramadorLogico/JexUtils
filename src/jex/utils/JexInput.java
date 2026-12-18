@@ -1,4 +1,4 @@
-package jex.utils.input;
+package jex.utils;
 
 import java.util.Scanner;
 

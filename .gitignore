@@ -4,3 +4,4 @@ bin
 
 # Ignora arquivos
 builder.sh
+docs/converterDocumentos.sh

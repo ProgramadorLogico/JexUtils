@@ -1,4 +1,4 @@
-package jex.utils.time;
+package jex.utils;
 
 import java.time.DayOfWeek;
 import java.time.LocalDate;
@@ -9,11 +9,11 @@ import java.time.ZoneId;
 import java.time.ZonedDateTime;
 
 public final class JexTime {
-	private DateTimeFormatter formatoData = DateTimeFormatter.ofPattern("dd/MM/yyyy");
-	private DateTimeFormatter formatoDataHora = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss");
-	private DateTimeFormatter formatoHora = DateTimeFormatter.ofPattern("HH:mm:ss");
+	private static DateTimeFormatter formatoData = DateTimeFormatter.ofPattern("dd/MM/yyyy");
+	private static DateTimeFormatter formatoDataHora = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss");
+	private static DateTimeFormatter formatoHora = DateTimeFormatter.ofPattern("HH:mm:ss");
 
-	public boolean definirFormatoData(String novoFormato) {
+	public static boolean definirFormatoData(String novoFormato) {
 		if (novoFormato != null && !novoFormato.trim().equals("")) {
 			formatoData = DateTimeFormatter.ofPattern(novoFormato);
 			return true;
@@ -22,7 +22,7 @@ public final class JexTime {
 		}
 	}
 
-	public boolean definirFormatoHora(String novoFormato) {
+	public static boolean definirFormatoHora(String novoFormato) {
 		if (novoFormato != null && !novoFormato.trim().equals("")) {
 			formatoHora = DateTimeFormatter.ofPattern(novoFormato);
 			return true;
@@ -31,7 +31,7 @@ public final class JexTime {
 		}
 	}
 
-	public boolean definirFormatoDataHora(String novoFormato) {
+	public static boolean definirFormatoDataHora(String novoFormato) {
 		if (novoFormato != null && !novoFormato.trim().equals("")) {
 			formatoDataHora = DateTimeFormatter.ofPattern(novoFormato);
 			return true;
@@ -40,35 +40,35 @@ public final class JexTime {
 		}
 	}
 
-	public String getHorarioAtual() {
+	public static String getHorarioAtual() {
 		return String.valueOf(LocalTime.now().format(formatoHora));
 	}
 
-	public String getDataAtual() {
+	public static String getDataAtual() {
 		return String.valueOf(LocalDate.now().format(formatoData));
 	}
 
-	public String getDataHoraAtual() {
+	public static String getDataHoraAtual() {
 		return String.valueOf(LocalDateTime.now().format(formatoDataHora));
 	}
 
-	public String getAno() {
+	public static String getAno() {
 		return String.valueOf(LocalDate.now().getYear());
 	}
 
-	public String getMes() {
+	public static String getMes() {
 		return String.valueOf(LocalDate.now().getMonthValue());
 	}
 
-	public String getDia() {
+	public static String getDia() {
 		return String.valueOf(LocalDate.now().getDayOfMonth());
 	}
 
-	public String getDiaDaSemana() {
+	public static String getDiaDaSemana() {
 		return String.valueOf(LocalDate.now().getDayOfWeek());
 	}
 
-	public String getDataHoraDeLocal(String local) {
+	public static String getDataHoraDeLocal(String local) {
 		return String.valueOf(ZonedDateTime.now(ZoneId.of(local)));
 	}
 }

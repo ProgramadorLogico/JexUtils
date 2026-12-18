@@ -1,4 +1,4 @@
-package jex.utils.properties;
+package jex.utils;
 
 import java.util.Properties;
 import java.io.File;
@@ -6,16 +6,16 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 
-import jex.utils.log.JexLog;
+import jex.utils.JexLog;
 
 public final class JexProperties {
 
-	public boolean definirPropriedade(Properties propriedades, String chave, String valor) {
+	public static boolean definirPropriedade(Properties propriedades, String chave, String valor) {
 		propriedades.setProperty(chave, valor);
 		return true;
 	}
 
-	public String obterPropriedade(Properties propriedades, String chave, String padrao) {
+	public static String obterPropriedade(Properties propriedades, String chave, String padrao) {
 		if (propriedades.getProperty(chave) == null) {
 			return padrao;
 		} else {
@@ -23,7 +23,7 @@ public final class JexProperties {
 		}
 	}
 
-	public boolean carregarPropriedades(File arquivo, Properties propriedades) {
+	public static boolean carregarPropriedades(File arquivo, Properties propriedades) {
 		if (!arquivo.exists() || !arquivo.isFile()) {
 			return false;
 		}
@@ -36,7 +36,7 @@ public final class JexProperties {
 		}
 	}
 
-	public boolean salvarPropriedades(File arquivo, Properties propriedades, String comentario) {
+	public static boolean salvarPropriedades(File arquivo, Properties propriedades, String comentario) {
 		File pastaPai = arquivo.getParentFile();
 		
 		try (FileOutputStream fos = new FileOutputStream(arquivo)) {
